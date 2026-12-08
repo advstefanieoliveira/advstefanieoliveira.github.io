@@ -1,0 +1,75 @@
+{
+  "name": "Stefanie Lima de Oliveira Advocacia",
+  "short_name": "Stefanie Lima",
+  "description": "Atelier Jurídico de excelência e alta corte. Advocacia estratégica, ética e humanizada com atendimento exclusivo 100% digital.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#FBF9F6",
+  "theme_color": "#543A2A",
+  "orientation": "portrait-primary",
+  "lang": "pt-BR",
+  "dir": "ltr",
+  "categories": [
+    "business",
+    "legal",
+    "productivity"
+  ],
+  "icons": [
+    {
+      "src": "assets/images/icons/favicon.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "assets/images/icons/favicon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "assets/images/icons/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Agendar Consulta",
+      "short_name": "Agendamento",
+      "description": "Solicitar triagem e consulta confidencial",
+      "url": "contato/",
+      "icons": [
+        {
+          "src": "assets/images/icons/favicon.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "Áreas de Atuação",
+      "short_name": "Especialidades",
+      "description": "Conhecer as áreas de atuação jurídica",
+      "url": "areas-de-atuacao/",
+      "icons": [
+        {
+          "src": "assets/images/icons/favicon.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "Sobre o Escritório",
+      "short_name": "Sobre",
+      "description": "Conheça a Dra. Stefanie Lima de Oliveira",
+      "url": "sobre/",
+      "icons": [
+        {
+          "src": "assets/images/icons/favicon.png",
+          "sizes": "192x192"
+        }
+      ]
+    }
+  ]
+}
